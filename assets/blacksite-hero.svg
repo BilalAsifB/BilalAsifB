@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" fill="none" role="img" aria-label="Bilal Asif Burney — AI Systems and Backend Engineer">
+  <title>Bilal Asif Burney — BLACKSITE Workstation Header</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0F12"/>
+      <stop offset="55%" stop-color="#090C0E"/>
+      <stop offset="100%" stop-color="#080C0D"/>
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="18%" cy="35%" r="52%">
+      <stop offset="0%" stop-color="#00E676" stop-opacity="0.09"/>
+      <stop offset="60%" stop-color="#00E676" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#00E676" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="scanBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00E676" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E676" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#00E676" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="signalGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E676" stop-opacity="0.15"/>
+      <stop offset="65%" stop-color="#00E676" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#69F0AE" stop-opacity="1"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#1D3329" fill-opacity="0.55"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="238" rx="6"/>
+    </clipPath>
+
+    <filter id="greenGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style><![CDATA[
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif;
+    }
+    .cursor {
+      animation: blink 1.15s steps(2, start) infinite;
+    }
+    .pulse-dot {
+      animation: pulseDot 2.6s ease-in-out infinite;
+    }
+    .pulse-ring {
+      animation: pulseRing 2.6s ease-out infinite;
+    }
+    .scanline {
+      animation: scanSweep 9s linear infinite;
+    }
+    .wave-trace {
+      stroke-dasharray: 240;
+      stroke-dashoffset: 240;
+      animation: traceWave 5.5s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.55; }
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.65; }
+      75% { transform: scale(2.4); opacity: 0; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateY(-44px); }
+      100% { transform: translateY(250px); }
+    }
+    @keyframes traceWave {
+      0% { stroke-dashoffset: 240; opacity: 0.35; }
+      55% { stroke-dashoffset: 0; opacity: 1; }
+      85% { stroke-dashoffset: 0; opacity: 0.9; }
+      100% { stroke-dashoffset: -240; opacity: 0.25; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .pulse-dot, .pulse-ring, .scanline, .wave-trace {
+        animation: none;
+      }
+      .wave-trace {
+        stroke-dashoffset: 0;
+      }
+    }
+  ]]></style>
+
+  <!-- Main Card Container -->
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="898" height="238" rx="6" fill="url(#bgGrad)"/>
+    <rect x="1" y="1" width="898" height="238" fill="url(#ambientGlow)"/>
+    <rect x="12" y="42" width="876" height="190" fill="url(#dotGrid)"/>
+
+    <!-- Subtle Vertical Scanline Sweep -->
+    <rect class="scanline" x="0" y="0" width="900" height="44" fill="url(#scanBeam)"/>
+
+    <!-- Top Status Bar -->
+    <rect x="1" y="1" width="898" height="37" fill="#0C1115" fill-opacity="0.88"/>
+    <line x1="1" y1="38" x2="899" y2="38" stroke="#18232B" stroke-width="1"/>
+
+    <!-- Status LED -->
+    <g transform="translate(26, 19)">
+      <circle class="pulse-ring" cx="0" cy="0" r="3.5" fill="none" stroke="#00E676" stroke-width="1"/>
+      <circle class="pulse-dot" cx="0" cy="0" r="3.2" fill="#00E676" filter="url(#greenGlow)"/>
+    </g>
+
+    <text x="40" y="23" class="mono" font-size="11" font-weight="600" fill="#00E676" letter-spacing="1.6">BLACKSITE // WORKSTATION</text>
+    <text x="876" y="23" class="mono" font-size="10.5" fill="#6E7C87" text-anchor="end" letter-spacing="1.1">NODE: BILAL-ASIF-B  ·  KARACHI, PK  ·  STATUS: ACTIVE</text>
+
+    <!-- Main Left Identity Column -->
+    <text x="34" y="75" class="mono" font-size="11" fill="#00E676" fill-opacity="0.85" letter-spacing="1.8">&gt; OPERATOR_DOSSIER</text>
+
+    <text x="34" y="121" class="sans" font-size="35" font-weight="700" fill="#E6EDF3" letter-spacing="1.2">BILAL ASIF BURNEY<tspan class="mono cursor" fill="#00E676" font-weight="400">_</tspan></text>
+
+    <text x="34" y="151" class="mono" font-size="12.5" font-weight="600" fill="#00E676" letter-spacing="1.1">AI SYSTEMS  ·  MULTI-AGENT PIPELINES  ·  CLOUD BACKEND</text>
+
+    <text x="34" y="179" class="sans" font-size="13.5" fill="#9AA5B1">B.S. Artificial Intelligence @ FAST NUCES  —  "I sleep, I wake, I build."</text>
+
+    <!-- Core Capability Pills -->
+    <g transform="translate(34, 197)">
+      <rect x="0" y="0" width="76" height="22" rx="3" fill="#0E1915" stroke="#1D4031" stroke-width="1"/>
+      <text x="38" y="14.5" class="mono" font-size="10" fill="#7CE8B0" text-anchor="middle" letter-spacing="0.8">PYTORCH</text>
+
+      <rect x="84" y="0" width="90" height="22" rx="3" fill="#0E1915" stroke="#1D4031" stroke-width="1"/>
+      <text x="129" y="14.5" class="mono" font-size="10" fill="#7CE8B0" text-anchor="middle" letter-spacing="0.8">LANGGRAPH</text>
+
+      <rect x="182" y="0" width="74" height="22" rx="3" fill="#0E1915" stroke="#1D4031" stroke-width="1"/>
+      <text x="219" y="14.5" class="mono" font-size="10" fill="#7CE8B0" text-anchor="middle" letter-spacing="0.8">FASTAPI</text>
+
+      <rect x="264" y="0" width="70" height="22" rx="3" fill="#0E1915" stroke="#1D4031" stroke-width="1"/>
+      <text x="299" y="14.5" class="mono" font-size="10" fill="#7CE8B0" text-anchor="middle" letter-spacing="0.8">DOCKER</text>
+
+      <rect x="342" y="0" width="66" height="22" rx="3" fill="#0E1915" stroke="#1D4031" stroke-width="1"/>
+      <text x="375" y="14.5" class="mono" font-size="10" fill="#7CE8B0" text-anchor="middle" letter-spacing="0.8">AZURE</text>
+    </g>
+
+    <!-- Right Operational Telemetry Module -->
+    <g transform="translate(626, 56)">
+      <rect x="0" y="0" width="246" height="164" rx="5" fill="#0C1116" fill-opacity="0.92" stroke="#19252E" stroke-width="1"/>
+
+      <text x="14" y="21" class="mono" font-size="10" font-weight="600" fill="#00E676" letter-spacing="1.4">SYSTEM TELEMETRY</text>
+      <text x="232" y="21" class="mono" font-size="9.5" fill="#4D5C68" text-anchor="end">v2.6</text>
+      <line x1="12" y1="30" x2="234" y2="30" stroke="#16212A" stroke-width="1"/>
+
+      <!-- Key-Value Readout -->
+      <text x="14" y="51" class="mono" font-size="10" fill="#637280">CORE</text>
+      <text x="232" y="51" class="mono" font-size="10" fill="#D4DCE3" text-anchor="end">PYTHON · C++ · SQL</text>
+
+      <text x="14" y="72" class="mono" font-size="10" fill="#637280">FOCUS</text>
+      <text x="232" y="72" class="mono" font-size="10" fill="#D4DCE3" text-anchor="end">LLM · CV · DEVSECOPS</text>
+
+      <text x="14" y="93" class="mono" font-size="10" fill="#637280">DEPLOY</text>
+      <text x="232" y="93" class="mono" font-size="10" fill="#D4DCE3" text-anchor="end">AZURE · GH ACTIONS</text>
+
+      <line x1="12" y1="106" x2="234" y2="106" stroke="#16212A" stroke-width="1"/>
+
+      <!-- Animated Signal Waveform -->
+      <line x1="14" y1="133" x2="232" y2="133" stroke="#14231D" stroke-width="1" stroke-dasharray="3 3"/>
+      <polyline points="14,133 44,133 56,125 66,139 78,116 90,142 102,128 114,133 148,133 160,122 172,140 184,118 196,136 208,133 232,133"
+                fill="none" stroke="#163527" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <polyline class="wave-trace"
+                points="14,133 44,133 56,125 66,139 78,116 90,142 102,128 114,133 148,133 160,122 172,140 184,118 196,136 208,133 232,133"
+                fill="none" stroke="url(#signalGrad)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" filter="url(#greenGlow)"/>
+
+      <text x="14" y="154" class="mono" font-size="9" fill="#4E606D" letter-spacing="0.8">PIPELINE: CONTINUOUS</text>
+      <text x="232" y="154" class="mono" font-size="9" fill="#00E676" text-anchor="end" letter-spacing="0.8">NOMINAL</text>
+    </g>
+  </g>
+
+  <!-- Outer Frame & Corner Registration Brackets -->
+  <rect x="1" y="1" width="898" height="238" rx="6" fill="none" stroke="#1B252E" stroke-width="1"/>
+  <path d="M1 15 V1 H15 M885 1 H899 V15 M1 225 V239 H15 M885 239 H899 V225" stroke="#00E676" stroke-width="1.6" stroke-opacity="0.85" fill="none"/>
+</svg>

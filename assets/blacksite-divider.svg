@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="16" viewBox="0 0 900 16" fill="none" role="presentation">
+  <defs>
+    <linearGradient id="pulseLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E676" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E676" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00E676" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="lineClip">
+      <rect x="20" y="7" width="860" height="2"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .signal-runner {
+      animation: runSignal 5.5s ease-in-out infinite;
+    }
+    @keyframes runSignal {
+      0% { transform: translateX(-160px); }
+      100% { transform: translateX(920px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-runner { animation: none; opacity: 0; }
+    }
+  ]]></style>
+
+  <!-- Hairline Track -->
+  <line x1="20" y1="8" x2="880" y2="8" stroke="#1B252E" stroke-width="1"/>
+
+  <!-- Traveling Phosphor Pulse -->
+  <g clip-path="url(#lineClip)">
+    <rect class="signal-runner" x="0" y="7" width="140" height="2" fill="url(#pulseLine)"/>
+  </g>
+
+  <!-- Subtle End Nodes & Center Tick -->
+  <rect x="8" y="6" width="4" height="4" fill="#00E676" fill-opacity="0.75"/>
+  <rect x="888" y="6" width="4" height="4" fill="#00E676" fill-opacity="0.75"/>
+  <polygon points="450,4 454,8 450,12 446,8" fill="#090C0E" stroke="#00E676" stroke-width="1" stroke-opacity="0.75"/>
+</svg>
